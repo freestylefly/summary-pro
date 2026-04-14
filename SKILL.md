@@ -1,5 +1,5 @@
 ---
-name: summary-pro
+name: summary-pro-skill
 description: >
   工作总结与年终总结智能生成助手。将平凡的日常工作提炼为闪闪发光的"高光时刻"。
   基于 STAR 原则（情境-任务-行动-结果）对关键项目进行深度重构，
@@ -7,7 +7,7 @@ description: >
   当用户提到"写总结""年终总结""季度复盘""晋升答辩""绩效汇报""工作回顾"时触发。
 ---
 
-# Summary Pro —— 工作总结智能生成助手
+# Summary Pro Skill —— 工作总结智能生成助手
 
 ## 概述
 
